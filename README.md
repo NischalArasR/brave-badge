@@ -24,4 +24,9 @@ Tap it, and it whispers your opening line so you can begin with confidence.
 
 ## Made by
 Nischal
+
+
+
+GIAN IS THE BEST
+
 ```
